@@ -1,0 +1,11 @@
+sherpa-onnx-bin
+soundfile
+sherpa-onnx
+kokoro-onnx
+misaki[ja]
+misaki
+gradio
+faster_whisper
+pydub
+openai
+unidic
